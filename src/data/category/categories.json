@@ -1,0 +1,20 @@
+[
+  {
+    "id": "raw-fish",
+    "name": "Raw Fish",
+    "description": "Premium selection of fresh and frozen fish sourced from global waters.",
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "raw-chicken",
+    "name": "Raw Chicken",
+    "description": "High-quality poultry products processed with the highest hygiene standards.",
+    "image": "https://images.unsplash.com/photo-1606728035253-49df8863001e?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "flowers",
+    "name": "Flowers",
+    "description": "Beautiful, fresh-cut flowers from the world's most renowned gardens.",
+    "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800&auto=format&fit=crop"
+  }
+]

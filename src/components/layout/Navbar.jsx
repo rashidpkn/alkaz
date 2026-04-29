@@ -8,11 +8,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'About Us', path: '/about' },
-    { name: 'Services', path: '/services' },
     { name: 'Products', path: '/products' },
-    { name: 'FAQ', path: '/faq' },
-    { name: 'Contact', path: '/contact' },
   ];
 
   return (
@@ -38,9 +34,6 @@ const Navbar = () => {
                 {link.name}
               </NavLink>
             ))}
-            <Link to="/contact" className="bg-primary hover:bg-opacity-90 text-white px-5 py-2.5 rounded-md font-medium transition-colors duration-200 flex items-center gap-2">
-              <FiPhoneCall /> Let's Talk
-            </Link>
           </div>
 
           <div className="md:hidden flex items-center">

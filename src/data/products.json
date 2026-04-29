@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "name": "Atlantic Salmon",
+    "category": "Raw Fish",
+    "description": "Premium whole Atlantic Salmon, sustainably sourced and flash-frozen to preserve peak freshness.",
+    "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "2",
+    "name": "Yellowfin Tuna",
+    "category": "Raw Fish",
+    "description": "Sashimi-grade Yellowfin Tuna flanks. Perfect for high-end restaurants and sushi bars.",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "3",
+    "name": "Whole Chicken",
+    "category": "Raw Chicken",
+    "description": "Grade A whole raw chicken, hygienically processed and ready for bulk distribution.",
+    "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "4",
+    "name": "Chicken Breast",
+    "category": "Raw Chicken",
+    "description": "Boneless, skinless chicken breasts. High protein, low fat, and vacuum packed.",
+    "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "5",
+    "name": "Dutch Tulips",
+    "category": "Flowers",
+    "description": "Freshly cut premium Dutch tulips in various vibrant colors. Sourced directly from growers.",
+    "image": "https://images.unsplash.com/photo-1520323232427-6b694fd1fd75?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "6",
+    "name": "Ecuadorian Roses",
+    "category": "Flowers",
+    "description": "Long-stem red roses from Ecuador. Known for their large heads and long vase life.",
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "7",
+    "name": "King Mackerel",
+    "category": "Raw Fish",
+    "description": "Wild-caught King Mackerel, known for its rich flavor and firm texture.",
+    "image": "https://images.unsplash.com/photo-1534123235357-e1b977477fde?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "8",
+    "name": "Chicken Thighs",
+    "category": "Raw Chicken",
+    "description": "Juicy and tender chicken thighs, perfect for grilling or slow cooking.",
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "9",
+    "name": "White Lilies",
+    "category": "Flowers",
+    "description": "Elegant white lilies with a sweet fragrance. Symbol of purity and refined beauty.",
+    "image": "https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  }
+]

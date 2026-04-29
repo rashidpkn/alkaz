@@ -34,11 +34,8 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-heading font-semibold mb-6">Quick Links</h3>
             <ul className="space-y-3">
-              <li><Link to="/about" className="text-gray-300 hover:text-accent transition-colors">About Us</Link></li>
-              <li><Link to="/services" className="text-gray-300 hover:text-accent transition-colors">Services</Link></li>
+              <li><Link to="/" className="text-gray-300 hover:text-accent transition-colors">Home</Link></li>
               <li><Link to="/products" className="text-gray-300 hover:text-accent transition-colors">Products</Link></li>
-              <li><Link to="/faq" className="text-gray-300 hover:text-accent transition-colors">FAQ</Link></li>
-              <li><Link to="/contact" className="text-gray-300 hover:text-accent transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -49,8 +46,6 @@ const Footer = () => {
               <li><Link to="/products?category=raw-fish" className="text-gray-300 hover:text-accent transition-colors">Premium Raw Fish</Link></li>
               <li><Link to="/products?category=raw-chicken" className="text-gray-300 hover:text-accent transition-colors">Quality Raw Chicken</Link></li>
               <li><Link to="/products?category=flowers" className="text-gray-300 hover:text-accent transition-colors">Fresh Flowers</Link></li>
-              <li><Link to="/services" className="text-gray-300 hover:text-accent transition-colors">Wholesale Supply</Link></li>
-              <li><Link to="/services" className="text-gray-300 hover:text-accent transition-colors">Cold Chain Logistics</Link></li>
             </ul>
           </div>
 

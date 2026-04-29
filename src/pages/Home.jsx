@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { FiArrowRight, FiCheckCircle } from 'react-icons/fi';
 import { motion } from 'framer-motion';
+import categories from '../data/category/categories.json';
 
 const Home = () => {
   return (
@@ -33,9 +34,6 @@ const Home = () => {
               <Link to="/products" className="bg-primary hover:bg-opacity-90 text-white px-8 py-4 rounded-md font-medium text-lg transition-colors duration-200 flex items-center justify-center">
                 View Products <FiArrowRight className="ml-2" />
               </Link>
-              <Link to="/contact" className="bg-white hover:bg-gray-100 text-textcolor px-8 py-4 rounded-md font-medium text-lg transition-colors duration-200 flex items-center justify-center">
-                Contact Us
-              </Link>
             </div>
           </motion.div>
         </div>
@@ -51,46 +49,30 @@ const Home = () => {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Category 1 */}
-            <div className="group relative rounded-xl overflow-hidden shadow-lg h-96 flex items-end">
-              <div className="absolute inset-0 bg-primary opacity-20 group-hover:opacity-10 transition-opacity"></div>
-              {/* placeholder color */}
-              <div className="absolute inset-0 bg-secondary z-[-1]"></div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-0"></div>
-              <div className="relative z-10 p-8 w-full transform transition-transform duration-300 group-hover:-translate-y-4">
-                <h3 className="text-2xl font-bold text-white mb-2">Premium Raw Fish</h3>
-                <p className="text-gray-200 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Sustainably caught, processed, and shipped to maintain optimal freshness.</p>
-                <Link to="/products?category=raw-fish" className="text-accent flex items-center font-medium">
-                  Browse Selection <FiArrowRight className="ml-1" />
-                </Link>
+            {categories.map((category) => (
+              <div key={category.id} className="group relative rounded-xl overflow-hidden shadow-lg h-96 flex items-end">
+                <div className="absolute inset-0 z-0">
+                  <img 
+                    src={category.image} 
+                    alt={category.name}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                </div>
+                <div className="relative z-10 p-8 w-full transform transition-transform duration-300 group-hover:-translate-y-4">
+                  <h3 className="text-2xl font-bold text-white mb-2">{category.name}</h3>
+                  <p className="text-gray-200 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">
+                    {category.description}
+                  </p>
+                  <Link 
+                    to={`/products?category=${category.name.toLowerCase().replace(' ', '-')}`} 
+                    className="text-accent flex items-center font-medium"
+                  >
+                    Browse Selection <FiArrowRight className="ml-1" />
+                  </Link>
+                </div>
               </div>
-            </div>
-
-            {/* Category 2 */}
-            <div className="group relative rounded-xl overflow-hidden shadow-lg h-96 flex items-end">
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-0"></div>
-              <div className="absolute inset-0 bg-orange-800 z-[-1]"></div>
-              <div className="relative z-10 p-8 w-full transform transition-transform duration-300 group-hover:-translate-y-4">
-                <h3 className="text-2xl font-bold text-white mb-2">Quality Raw Chicken</h3>
-                <p className="text-gray-200 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Hygienically processed raw chicken ready for bulk international delivery.</p>
-                <Link to="/products?category=raw-chicken" className="text-accent flex items-center font-medium">
-                  Browse Selection <FiArrowRight className="ml-1" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Category 3 */}
-            <div className="group relative rounded-xl overflow-hidden shadow-lg h-96 flex items-end">
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-0"></div>
-              <div className="absolute inset-0 bg-pink-800 z-[-1]"></div>
-              <div className="relative z-10 p-8 w-full transform transition-transform duration-300 group-hover:-translate-y-4">
-                <h3 className="text-2xl font-bold text-white mb-2">Fresh Flowers</h3>
-                <p className="text-gray-200 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Vibrant, long-lasting blooms sourced from the world's best farms.</p>
-                <Link to="/products?category=flowers" className="text-accent flex items-center font-medium">
-                  Browse Selection <FiArrowRight className="ml-1" />
-                </Link>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -121,8 +103,8 @@ const Home = () => {
               </ul>
               
               <div className="mt-10">
-                <Link to="/about" className="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-md font-medium transition-colors">
-                  Learn More About Us
+                <Link to="/products" className="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-md font-medium transition-colors">
+                  Browse Our Selection
                 </Link>
               </div>
             </div>
@@ -162,8 +144,8 @@ const Home = () => {
           <p className="text-xl text-primary-100 mb-10 max-w-3xl mx-auto opacity-90">
             Contact our dedicated trade specialists today for a custom quote on bulk raw fish, chicken, or flowers.
           </p>
-          <Link to="/contact" className="bg-accent hover:bg-opacity-90 text-white px-10 py-4 rounded-md font-bold text-lg inline-block transition-transform transform hover:-translate-y-1 shadow-lg">
-            Request A Quote
+          <Link to="/products" className="bg-accent hover:bg-opacity-90 text-white px-10 py-4 rounded-md font-bold text-lg inline-block transition-transform transform hover:-translate-y-1 shadow-lg">
+            See All Products
           </Link>
         </div>
       </section>
