@@ -1,82 +1,226 @@
 [
   {
     "id": "1",
-    "name": "Atlantic Salmon",
-    "category": "Raw Fish",
-    "description": "Premium whole Atlantic Salmon, sustainably sourced and flash-frozen to preserve peak freshness.",
-    "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?q=80&w=800&auto=format&fit=crop",
+    "name": "Basmati Indian Gate 35KG",
+    "category": "Rice & Grains",
+    "description": "Premium long-grain Basmati rice from Indian Gate, known for its aroma and fluffy texture. Bulk 35KG packing.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=800&auto=format&fit=crop",
     "isFeatured": true,
     "price": "Contact for price"
   },
   {
     "id": "2",
-    "name": "Yellowfin Tuna",
-    "category": "Raw Fish",
-    "description": "Sashimi-grade Yellowfin Tuna flanks. Perfect for high-end restaurants and sushi bars.",
-    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=800&auto=format&fit=crop",
+    "name": "Sona Rice Boiled 35KG",
+    "category": "Rice & Grains",
+    "description": "High-quality boiled Sona rice, perfect for daily meals. Available in 35KG bags.",
+    "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   },
   {
     "id": "3",
-    "name": "Whole Chicken",
-    "category": "Raw Chicken",
-    "description": "Grade A whole raw chicken, hygienically processed and ready for bulk distribution.",
-    "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?q=80&w=800&auto=format&fit=crop",
+    "name": "Dal Masur 15KG",
+    "category": "Pulses & Lentils",
+    "description": "Split red lentils (Dal Masur), a staple in many cuisines. High in protein. 15KG packing.",
+    "image": "https://images.unsplash.com/photo-1547050605-2f4063dec462?q=80&w=800&auto=format&fit=crop",
     "isFeatured": true,
     "price": "Contact for price"
   },
   {
     "id": "4",
-    "name": "Chicken Breast",
-    "category": "Raw Chicken",
-    "description": "Boneless, skinless chicken breasts. High protein, low fat, and vacuum packed.",
-    "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?q=80&w=800&auto=format&fit=crop",
+    "name": "Black Eye Bean 15KG",
+    "category": "Pulses & Lentils",
+    "description": "Premium black eye beans, dried and ready for cooking. 15KG bulk pack.",
+    "image": "https://images.unsplash.com/photo-1551462147-37885acc3c41?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   },
   {
     "id": "5",
-    "name": "Dutch Tulips",
-    "category": "Flowers",
-    "description": "Freshly cut premium Dutch tulips in various vibrant colors. Sourced directly from growers.",
-    "image": "https://images.unsplash.com/photo-1520323232427-6b694fd1fd75?q=80&w=800&auto=format&fit=crop",
+    "name": "Biryani Masala 100GM",
+    "category": "Spices & Masala",
+    "description": "A perfect blend of aromatic spices for the most flavorful Biryani. 100GM pack.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
     "isFeatured": true,
     "price": "Contact for price"
   },
   {
     "id": "6",
-    "name": "Ecuadorian Roses",
-    "category": "Flowers",
-    "description": "Long-stem red roses from Ecuador. Known for their large heads and long vase life.",
-    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop",
+    "name": "Chicken Masala Kerala Kitchen 1KG",
+    "category": "Spices & Masala",
+    "description": "Authentic Kerala style chicken masala for a rich and spicy curry. 1KG bulk pack.",
+    "image": "https://images.unsplash.com/photo-1613292443284-8d10ef9383fe?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   },
   {
     "id": "7",
-    "name": "King Mackerel",
-    "category": "Raw Fish",
-    "description": "Wild-caught King Mackerel, known for its rich flavor and firm texture.",
-    "image": "https://images.unsplash.com/photo-1534123235357-e1b977477fde?q=80&w=800&auto=format&fit=crop",
+    "name": "Rasam Powder Kerala Kitchen",
+    "category": "Spices & Masala",
+    "description": "Traditional Rasam powder from Kerala Kitchen for authentic South Indian soup.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   },
   {
     "id": "8",
-    "name": "Chicken Thighs",
-    "category": "Raw Chicken",
-    "description": "Juicy and tender chicken thighs, perfect for grilling or slow cooking.",
-    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=800&auto=format&fit=crop",
+    "name": "Veg Masala 777",
+    "category": "Spices & Masala",
+    "description": "Versatile vegetable masala from 777 brand, perfect for all veg preparations.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   },
   {
     "id": "9",
-    "name": "White Lilies",
-    "category": "Flowers",
-    "description": "Elegant white lilies with a sweet fragrance. Symbol of purity and refined beauty.",
-    "image": "https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?q=80&w=800&auto=format&fit=crop",
+    "name": "Turmeric Powder Sunko 25KG",
+    "category": "Spices & Masala",
+    "description": "Pure Turmeric powder from Sunko. Vibrant color and rich in curcumin. 25KG bulk.",
+    "image": "https://images.unsplash.com/photo-1615485245456-538ca274471b?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "10",
+    "name": "Coriander Powder 777 25KG",
+    "category": "Spices & Masala",
+    "description": "Finely ground coriander powder from 777. Essential for aromatic curries. 25KG bulk.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "11",
+    "name": "Dry Chilly Long KFC",
+    "category": "Spices & Masala",
+    "description": "Premium quality long dry chilies, perfect for adding heat and color to dishes.",
+    "image": "https://images.unsplash.com/photo-1518935043818-f68285918739?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "12",
+    "name": "Chilly Powder 777 25KG",
+    "category": "Spices & Masala",
+    "description": "Hot and vibrant red chilly powder from 777. 25KG bulk pack.",
+    "image": "https://images.unsplash.com/photo-1518935043818-f68285918739?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "13",
+    "name": "Chicken Leg Quarters Tyson",
+    "category": "Meat & Frozen",
+    "description": "Premium Chicken Leg Quarters from Tyson. High quality, tender and juicy.",
+    "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "14",
+    "name": "Palm Oil 18 Liter",
+    "category": "Dry items",
+    "description": "Refined Palm Oil for commercial frying and cooking. 18 Liter tin pack.",
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "15",
+    "name": "Jeera Seed",
+    "category": "Dry items",
+    "description": "Whole Cumin seeds (Jeera), highly aromatic and essential for tempering.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "16",
+    "name": "Fenal Seed",
+    "category": "Dry items",
+    "description": "Whole Fennel seeds, known for their sweet flavor and digestive properties.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "17",
+    "name": "Bay Leaves 10KG",
+    "category": "Dry items",
+    "description": "Dried Bay leaves for flavoring soups, stews and biryanis. 10KG bulk.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "18",
+    "name": "Kasthuri Methi",
+    "category": "Dry items",
+    "description": "Dried Fenugreek leaves (Kasthuri Methi) for that distinct aroma in curries.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "19",
+    "name": "Coconut Milk Powder",
+    "category": "Dry items",
+    "description": "Instant coconut milk powder, perfect for curries and desserts.",
+    "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "20",
+    "name": "Desiccated Coconut Powder",
+    "category": "Dry items",
+    "description": "High quality desiccated coconut powder for baking and cooking.",
+    "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "21",
+    "name": "Soy Sauce FD3",
+    "category": "Dry items",
+    "description": "Premium Soy Sauce for enhancing the flavor of Asian dishes.",
+    "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "22",
+    "name": "Ajinomoto 400GM",
+    "category": "Dry items",
+    "description": "MSG seasoning to enhance umami flavor in various dishes. 400GM pack.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "23",
+    "name": "Bio Carbonate",
+    "category": "Dry items",
+    "description": "Sodium Bicarbonate for culinary and cleaning purposes.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": false,
+    "price": "Contact for price"
+  },
+  {
+    "id": "24",
+    "name": "Chakki Atta QFM 10KG",
+    "category": "Dry items",
+    "description": "Premium whole wheat flour (Chakki Atta) from QFM. 10KG bag.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop",
+    "isFeatured": true,
+    "price": "Contact for price"
+  },
+  {
+    "id": "25",
+    "name": "Flour #1 Malabar",
+    "category": "Dry items",
+    "description": "High-quality refined flour (Maida) Malabar brand, perfect for parottas and baking.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop",
     "isFeatured": false,
     "price": "Contact for price"
   }

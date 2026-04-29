@@ -25,10 +25,10 @@ const Home = () => {
               Premium Quality Sourcing
             </span>
             <h1 className="text-4xl md:text-6xl font-heading font-bold text-white leading-tight mb-6">
-              Delivering Freshness from <span className="text-accent">Source to Market.</span>
+              Quality Food Trading <span className="text-accent">From Source to Table.</span>
             </h1>
             <p className="text-xl text-gray-200 mb-10 leading-relaxed max-w-2xl">
-              FreshTrade is a global leader in supplying premium raw fish, top-quality raw chicken, and exquisite fresh flowers to businesses worldwide.
+              FreshTrade is a global leader in supplying premium rice, pulses, spices, and high-quality frozen food products to businesses worldwide.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link to="/products" className="bg-primary hover:bg-opacity-90 text-white px-8 py-4 rounded-md font-medium text-lg transition-colors duration-200 flex items-center justify-center">
@@ -65,7 +65,7 @@ const Home = () => {
                     {category.description}
                   </p>
                   <Link 
-                    to={`/products?category=${category.name.toLowerCase().replace(' ', '-')}`} 
+                    to={`/products?category=${category.slug}`} 
                     className="text-accent flex items-center font-medium"
                   >
                     Browse Selection <FiArrowRight className="ml-1" />
@@ -142,7 +142,7 @@ const Home = () => {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
           <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6">Ready to scale your supply?</h2>
           <p className="text-xl text-primary-100 mb-10 max-w-3xl mx-auto opacity-90">
-            Contact our dedicated trade specialists today for a custom quote on bulk raw fish, chicken, or flowers.
+            Contact our dedicated trade specialists today for a custom quote on bulk rice, grains, spices, and frozen meat.
           </p>
           <Link to="/products" className="bg-accent hover:bg-opacity-90 text-white px-10 py-4 rounded-md font-bold text-lg inline-block transition-transform transform hover:-translate-y-1 shadow-lg">
             See All Products

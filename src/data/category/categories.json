@@ -1,20 +1,37 @@
 [
   {
-    "id": "raw-fish",
-    "name": "Raw Fish",
-    "description": "Premium selection of fresh and frozen fish sourced from global waters.",
-    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800&auto=format&fit=crop"
+    "id": "rice-grains",
+    "slug": "rice-and-grains",
+    "name": "Rice & Grains",
+    "description": "Premium quality rice and essential grains sourced from the finest farms.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=800&auto=format&fit=crop"
   },
   {
-    "id": "raw-chicken",
-    "name": "Raw Chicken",
-    "description": "High-quality poultry products processed with the highest hygiene standards.",
-    "image": "https://images.unsplash.com/photo-1606728035253-49df8863001e?q=80&w=800&auto=format&fit=crop"
+    "id": "pulses-lentils",
+    "slug": "pulses-and-lentils",
+    "name": "Pulses & Lentils",
+    "description": "A wide variety of nutritious pulses and lentils for your daily needs.",
+    "image": "https://images.unsplash.com/photo-1547050605-2f4063dec462?q=80&w=800&auto=format&fit=crop"
   },
   {
-    "id": "flowers",
-    "name": "Flowers",
-    "description": "Beautiful, fresh-cut flowers from the world's most renowned gardens.",
-    "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800&auto=format&fit=crop"
+    "id": "spices-masala",
+    "slug": "spices-and-masala",
+    "name": "Spices & Masala",
+    "description": "Authentic spices and masalas to bring out the true flavors of every dish.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "meat-frozen",
+    "slug": "meat-and-frozen",
+    "name": "Meat & Frozen",
+    "description": "Premium cuts of meat and high-quality frozen food products.",
+    "image": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "dry-items",
+    "slug": "dry-items",
+    "name": "Dry items",
+    "description": "Essential dry goods, oils, and pantry staples for commercial and home use.",
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?q=80&w=800&auto=format&fit=crop"
   }
 ]

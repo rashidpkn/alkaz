@@ -24,30 +24,34 @@ const Products = () => {
     ? products 
     : products.filter(product => product.category.toLowerCase() === activeCategory.toLowerCase());
 
-  const handleCategoryChange = (cat) => {
-    setActiveCategory(cat);
-    if (cat === 'All') {
+  const handleCategoryChange = (catName) => {
+    setActiveCategory(catName);
+    if (catName === 'All') {
       setSearchParams({});
     } else {
-      setSearchParams({ category: cat.toLowerCase().replace(' ', '-') });
+      const category = categoriesData.find(c => c.name === catName);
+      if (category) {
+        setSearchParams({ category: category.slug });
+      }
     }
   };
 
   useEffect(() => {
     const catParam = searchParams.get('category');
     if (catParam) {
-      const formatted = catParam.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-      // Check if the formatted category exists in our categories list
-      const exists = categories.some(c => c.toLowerCase() === formatted.toLowerCase());
-      if (exists) {
-         setActiveCategory(formatted);
+      // Find matching category from our data using slug
+      const matchedCategory = categoriesData.find(c => c.slug === catParam);
+      if (matchedCategory) {
+        setActiveCategory(matchedCategory.name);
+      } else if (catParam.toLowerCase() === 'all') {
+        setActiveCategory('All');
       } else {
-         setActiveCategory('All');
+        setActiveCategory('All');
       }
     } else {
       setActiveCategory('All');
     }
-  }, [searchParams, categories]);
+  }, [searchParams, categoriesData]);
 
   return (
     <div className="py-12 bg-background min-h-screen">
